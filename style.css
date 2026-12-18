@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#100711;color:#ffe8f5}
+body{overflow-x:hidden;font-family:'Cormorant Garamond',Georgia,serif}
+.scene{min-height:100svh;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:34px 18px 24px;background:radial-gradient(ellipse at 50% 45%,#3a1233 0%,#1b0b1d 42%,#100711 76%)}
+.scene:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.2;background-image:radial-gradient(#ffc4e8 .7px,transparent .7px);background-size:27px 27px}
+.stats{position:absolute;top:28px;left:28px;z-index:2;font:11px/1.6 'DM Mono',monospace;color:#e9b6d8}.count{font:600 30px/1 'Cormorant Garamond',serif;color:#fff0fa;margin-bottom:5px}
+#flower{width:min(88vw,620px);height:min(58vh,520px);min-height:310px;display:grid;place-items:center;z-index:1}
+.rose{width:260px;height:330px;position:relative;transform-style:preserve-3d;animation:float 4s ease-in-out infinite}
+.petals{position:absolute;width:240px;height:210px;top:15px;left:10px;transform-style:preserve-3d;animation:turn 18s linear infinite}
+.petal{position:absolute;left:91px;top:50px;width:62px;height:105px;border-radius:65% 65% 48% 48%;transform-origin:50% 88%;background:radial-gradient(ellipse at 35% 25%,#ffd1ed 0%,#ff8ac9 35%,#c52b80 78%,#76134e 100%);box-shadow:inset -8px -9px 16px #6e164d66,0 0 15px #ff78c744;border:1px solid #ffc0e455}
+.petal.inner{width:48px;height:78px;left:98px;top:72px;background:radial-gradient(ellipse at 35% 20%,#ffe0f2,#fa72b9 48%,#a51e68)}
+.rose-center{position:absolute;z-index:4;top:91px;left:111px;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe1f1,#e84d9e 55%,#8c1a5a);box-shadow:0 0 22px #ff8acb}
+.stem{position:absolute;left:126px;top:180px;width:9px;height:145px;border-radius:9px;background:linear-gradient(90deg,#145b3c,#50c17d,#17633f);transform:rotate(3deg)}
+.leaf{position:absolute;top:224px;width:78px;height:32px;background:linear-gradient(135deg,#78e6a0,#16784c 75%);border-radius:100% 0 100% 0;box-shadow:inset 0 0 8px #c4ffd055}
+.leaf-left{left:55px;transform:rotate(18deg)}.leaf-right{left:132px;top:265px;transform:scaleX(-1) rotate(20deg)}
+.message{z-index:2;text-align:center;margin-top:-8px;max-width:540px}.eyebrow{color:#d99ac4;text-transform:uppercase;letter-spacing:.22em;font:10px 'DM Mono',monospace}
+h1{font-size:clamp(42px,8vw,76px);line-height:.95;font-weight:500;margin:10px 0}h1 span{color:#ff8dcc;font-style:italic}
+.message>p:not(.eyebrow){color:#e6c3da;font-size:19px;margin:12px 0 20px}
+button{border:1px solid #d96ba9;background:rgba(108,24,79,.35);color:#ffe9f6;border-radius:999px;padding:12px 22px;font:12px 'DM Mono',monospace;cursor:pointer}
+button:active{background:#8c2c69;transform:scale(.97)}
+.ticker{z-index:2;color:#c57da9;font:10px 'DM Mono',monospace;letter-spacing:.08em;margin-top:26px;text-align:center;min-height:16px}footer{z-index:2;color:#8f5c7f;font:10px 'DM Mono',monospace;margin-top:22px}
+@keyframes float{0%,100%{transform:translateY(7px) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+@keyframes turn{from{transform:rotateY(0deg) rotateZ(-5deg)}to{transform:rotateY(360deg) rotateZ(5deg)}}
+@media(max-width:520px){.stats{top:18px;left:18px;font-size:9px}.count{font-size:25px}#flower{height:48vh;min-height:290px;margin-top:48px}.rose{transform:scale(.88)}.message>p:not(.eyebrow){font-size:17px}}
